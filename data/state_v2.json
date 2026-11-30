@@ -1,1 +1,1052 @@
-{}
+{
+  "sigcomm-2027-main": {
+    "deadlines": {},
+    "cache": {},
+    "checked": "2026-11-30T22:27:56.858982+00:00",
+    "status": "error",
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
+  },
+  "mobicom-2027-main": {
+    "deadlines": {
+      "summer|abstract": {
+        "date": "2026-08-26",
+        "time": "23:59",
+        "timezone": "AoE",
+        "utc": "2026-08-27T11:59:00+00:00",
+        "source": "https://www.sigmobile.org/mobicom/2027/cfp.html",
+        "evidence": "Abstract Registration August 26, 2026 23:59 AoE",
+        "edition_evidence": "MobiCom 2027: The 33rd Annual International Conference on Mobile Computing and Networking MobiCom'27",
+        "cycle_evidence": "Summer",
+        "cycle": "summer",
+        "kind": "abstract",
+        "timezone_assumed": false
+      },
+      "summer|paper": {
+        "date": "2026-09-02",
+        "time": "23:59",
+        "timezone": "AoE",
+        "utc": "2026-09-03T11:59:00+00:00",
+        "source": "https://www.sigmobile.org/mobicom/2027/cfp.html",
+        "evidence": "Paper Submission September 2, 2026 23:59 AoE",
+        "edition_evidence": "MobiCom 2027: The 33rd Annual International Conference on Mobile Computing and Networking MobiCom'27",
+        "cycle_evidence": "Summer",
+        "cycle": "summer",
+        "kind": "paper",
+        "timezone_assumed": false
+      }
+    },
+    "cache": {
+      "https://www.sigmobile.org/mobicom/2027/cfp.html": {
+        "hash": "9f9d7ab9640cdf77fedb8fcd842971b0e9220fd5d0750b610c51952511be1706",
+        "found": {
+          "summer|abstract": {
+            "date": "2026-08-26",
+            "time": "23:59",
+            "timezone": "AoE",
+            "utc": "2026-08-27T11:59:00+00:00",
+            "source": "https://www.sigmobile.org/mobicom/2027/cfp.html",
+            "evidence": "Abstract Registration August 26, 2026 23:59 AoE",
+            "edition_evidence": "MobiCom 2027: The 33rd Annual International Conference on Mobile Computing and Networking MobiCom'27",
+            "cycle_evidence": "Summer",
+            "cycle": "summer",
+            "kind": "abstract",
+            "timezone_assumed": false
+          },
+          "summer|paper": {
+            "date": "2026-09-02",
+            "time": "23:59",
+            "timezone": "AoE",
+            "utc": "2026-09-03T11:59:00+00:00",
+            "source": "https://www.sigmobile.org/mobicom/2027/cfp.html",
+            "evidence": "Paper Submission September 2, 2026 23:59 AoE",
+            "edition_evidence": "MobiCom 2027: The 33rd Annual International Conference on Mobile Computing and Networking MobiCom'27",
+            "cycle_evidence": "Summer",
+            "cycle": "summer",
+            "kind": "paper",
+            "timezone_assumed": false
+          }
+        }
+      }
+    },
+    "checked": "2026-11-30T22:29:34.879711+00:00",
+    "status": "ok",
+    "error": "",
+    "initialized": true
+  },
+  "infocom-2027-main": {
+    "deadlines": {
+      "single|abstract": {
+        "date": "2026-07-24",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-07-25T11:59:00+00:00",
+        "source": "https://infocom2027.ieee-infocom.org/authors",
+        "evidence": "Abstract Due 24 July 2026",
+        "edition_evidence": "IEEE INFOCOM 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "abstract",
+        "timezone_assumed": true
+      },
+      "single|paper": {
+        "date": "2026-07-31",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-08-01T11:59:00+00:00",
+        "source": "https://infocom2027.ieee-infocom.org/authors",
+        "evidence": "Full Paper Due 31 July 2026",
+        "edition_evidence": "IEEE INFOCOM 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "paper",
+        "timezone_assumed": true
+      }
+    },
+    "cache": {
+      "https://infocom2027.ieee-infocom.org/authors": {
+        "hash": "15c72b8f5c19d849f831ddf405c6ab3802ebaa04575c47a15ba7114c7bf58139",
+        "found": {
+          "single|abstract": {
+            "date": "2026-07-24",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-07-25T11:59:00+00:00",
+            "source": "https://infocom2027.ieee-infocom.org/authors",
+            "evidence": "Abstract Due 24 July 2026",
+            "edition_evidence": "IEEE INFOCOM 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "abstract",
+            "timezone_assumed": true
+          },
+          "single|paper": {
+            "date": "2026-07-31",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-08-01T11:59:00+00:00",
+            "source": "https://infocom2027.ieee-infocom.org/authors",
+            "evidence": "Full Paper Due 31 July 2026",
+            "edition_evidence": "IEEE INFOCOM 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          }
+        }
+      }
+    },
+    "checked": "2026-11-30T22:29:36.479572+00:00",
+    "status": "partial",
+    "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
+    "initialized": true
+  },
+  "conext-2027-main": {
+    "deadlines": {
+      "june|notification": {
+        "date": "2027-09-10",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-09-11T11:59:00+00:00",
+        "source": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html",
+        "evidence": "Notification of Acceptance: September 10, 2027",
+        "edition_evidence": "ACM CoNEXT 2027",
+        "cycle_evidence": "June submission",
+        "cycle": "june",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "june|camera_ready": {
+        "date": "2027-10-11",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-10-12T11:59:00+00:00",
+        "source": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html",
+        "evidence": "Camera Ready for accepted papers: October 11, 2027",
+        "edition_evidence": "ACM CoNEXT 2027",
+        "cycle_evidence": "June submission",
+        "cycle": "june",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      }
+    },
+    "cache": {
+      "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html": {
+        "hash": "c80664da869ec176e4d92a95a07073cf3cee2a7f0dc202a74c0fe4247e4142fb",
+        "found": {
+          "june|notification": {
+            "date": "2027-09-10",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-09-11T11:59:00+00:00",
+            "source": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html",
+            "evidence": "Notification of Acceptance: September 10, 2027",
+            "edition_evidence": "ACM CoNEXT 2027",
+            "cycle_evidence": "June submission",
+            "cycle": "june",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "june|camera_ready": {
+            "date": "2027-10-11",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-10-12T11:59:00+00:00",
+            "source": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html",
+            "evidence": "Camera Ready for accepted papers: October 11, 2027",
+            "edition_evidence": "ACM CoNEXT 2027",
+            "cycle_evidence": "June submission",
+            "cycle": "june",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      }
+    },
+    "checked": "2026-11-30T22:29:56.196405+00:00",
+    "status": "ok",
+    "error": "",
+    "initialized": true
+  },
+  "secon-2027-main": {
+    "deadlines": {
+      "single|paper": {
+        "date": "2026-12-22",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-12-23T11:59:00+00:00",
+        "source": "https://secon2027.ieee-secon.org/authors",
+        "evidence": "Paper Submission Deadline 22 December 2026 (Deadline Extended)",
+        "edition_evidence": "IEEE SECON 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "single|notification": {
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-16T11:59:00+00:00",
+        "source": "https://secon2027.ieee-secon.org/authors",
+        "evidence": "Notification of Acceptance 15 February 2027",
+        "edition_evidence": "IEEE SECON 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "single|camera_ready": {
+        "date": "2027-03-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-03-16T11:59:00+00:00",
+        "source": "https://secon2027.ieee-secon.org/authors",
+        "evidence": "Camera-Ready Papers Due 15 March 2027",
+        "edition_evidence": "IEEE SECON 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      }
+    },
+    "cache": {
+      "https://secon2027.ieee-secon.org/call-papers": {
+        "hash": "1620c6f328fc8f777aa9988ef03e730570d02c938f41f1b516ad342ef14157bb",
+        "found": {
+          "single|paper": {
+            "date": "2026-12-22",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-12-23T11:59:00+00:00",
+            "source": "https://secon2027.ieee-secon.org/call-papers",
+            "evidence": "Paper Submission Deadline 22 December 2026",
+            "edition_evidence": "IEEE SECON 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-02-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-16T11:59:00+00:00",
+            "source": "https://secon2027.ieee-secon.org/call-papers",
+            "evidence": "Notification of Acceptance 15 February 2027",
+            "edition_evidence": "IEEE SECON 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-03-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-03-16T11:59:00+00:00",
+            "source": "https://secon2027.ieee-secon.org/call-papers",
+            "evidence": "Camera-Ready Papers Due 15 March 2027",
+            "edition_evidence": "IEEE SECON 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      },
+      "https://secon2027.ieee-secon.org/authors": {
+        "hash": "675d7cbe7e5535b99c82f557e319911ec3b6d14af0dc96265d823ee5835ee631",
+        "found": {
+          "single|paper": {
+            "date": "2026-12-22",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-12-23T11:59:00+00:00",
+            "source": "https://secon2027.ieee-secon.org/authors",
+            "evidence": "Paper Submission Deadline 22 December 2026 (Deadline Extended)",
+            "edition_evidence": "IEEE SECON 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-02-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-16T11:59:00+00:00",
+            "source": "https://secon2027.ieee-secon.org/authors",
+            "evidence": "Notification of Acceptance 15 February 2027",
+            "edition_evidence": "IEEE SECON 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-03-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-03-16T11:59:00+00:00",
+            "source": "https://secon2027.ieee-secon.org/authors",
+            "evidence": "Camera-Ready Papers Due 15 March 2027",
+            "edition_evidence": "IEEE SECON 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      }
+    },
+    "checked": "2026-11-30T22:30:01.290056+00:00",
+    "status": "ok",
+    "error": "",
+    "initialized": true
+  },
+  "lcn-2027-main": {
+    "deadlines": {},
+    "cache": {},
+    "checked": "2026-11-30T22:30:10.566945+00:00",
+    "status": "error",
+    "error": "https://www.ieeelcn.org/: ValueError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ServerError; https://www.ieeelcn.org/Author_CfP.html: ValueError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ValueError"
+  },
+  "globecom-2027-main": {
+    "deadlines": {},
+    "cache": {},
+    "checked": "2026-11-30T22:33:13.386854+00:00",
+    "status": "error",
+    "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
+  },
+  "icc-2027-main": {
+    "deadlines": {
+      "single|paper": {
+        "date": "2026-10-30",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-10-31T11:59:00+00:00",
+        "source": "https://icc2027.ieee-icc.org/authors",
+        "evidence": "Paper Submission Deadline 30 October 2026",
+        "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "single|notification": {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-01-16T11:59:00+00:00",
+        "source": "https://icc2027.ieee-icc.org/authors",
+        "evidence": "Notification of Acceptance 15 January 2027",
+        "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "single|camera_ready": {
+        "date": "2027-02-19",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-20T11:59:00+00:00",
+        "source": "https://icc2027.ieee-icc.org/authors",
+        "evidence": "Camera-Ready Papers Due 19 February 2027",
+        "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      }
+    },
+    "cache": {
+      "https://icc2027.ieee-icc.org/authors/call-symposium-papers": {
+        "hash": "14ac17e3ab214f978c0bd581194ea7ba0eac915cfc32aa83f9b0761bcf7669fc",
+        "found": {
+          "single|paper": {
+            "date": "2026-10-30",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-10-31T11:59:00+00:00",
+            "source": "https://icc2027.ieee-icc.org/authors/call-symposium-papers",
+            "evidence": "Paper Submission Deadline 30 October 2026 Firm Deadline",
+            "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-01-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-01-16T11:59:00+00:00",
+            "source": "https://icc2027.ieee-icc.org/authors/call-symposium-papers",
+            "evidence": "Notification of Acceptance 15 January 2027",
+            "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-02-19",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-20T11:59:00+00:00",
+            "source": "https://icc2027.ieee-icc.org/authors/call-symposium-papers",
+            "evidence": "Camera-Ready Papers Due 19 February 2027",
+            "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      },
+      "https://icc2027.ieee-icc.org/authors": {
+        "hash": "6163fceb443138fe857d8e2da6f69f68571c1de1d17422dc7092bec4043664fb",
+        "found": {
+          "single|paper": {
+            "date": "2026-10-30",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-10-31T11:59:00+00:00",
+            "source": "https://icc2027.ieee-icc.org/authors",
+            "evidence": "Paper Submission Deadline 30 October 2026",
+            "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-01-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-01-16T11:59:00+00:00",
+            "source": "https://icc2027.ieee-icc.org/authors",
+            "evidence": "Notification of Acceptance 15 January 2027",
+            "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-02-19",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-20T11:59:00+00:00",
+            "source": "https://icc2027.ieee-icc.org/authors",
+            "evidence": "Camera-Ready Papers Due 19 February 2027",
+            "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      }
+    },
+    "checked": "2026-11-30T22:33:14.099444+00:00",
+    "status": "ok",
+    "error": "",
+    "initialized": true
+  },
+  "wcnc-2027-main": {
+    "deadlines": {
+      "single|paper": {
+        "date": "2026-11-09",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-11-10T11:59:00+00:00",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors",
+        "evidence": "Paper Submission Deadline 09 November 2026 (Firm Deadline)",
+        "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "single|notification": {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-01-16T11:59:00+00:00",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors",
+        "evidence": "Acceptance Notification 15 January 2027",
+        "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "single|camera_ready": {
+        "date": "2027-02-08",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-09T11:59:00+00:00",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors",
+        "evidence": "Camera-Ready Papers 08 February 2027",
+        "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      }
+    },
+    "cache": {
+      "https://wcnc2027.ieee-wcnc.org/authors/call-papers": {
+        "hash": "41ed4890ef62a29ed5d5b950f2f84078d270b9a6da656cc09bee29ff4c496829",
+        "found": {
+          "single|paper": {
+            "date": "2026-11-09",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-11-10T11:59:00+00:00",
+            "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
+            "evidence": "Paper Submission Deadline 9 November 2026",
+            "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-01-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-01-16T11:59:00+00:00",
+            "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
+            "evidence": "Acceptance Notification 15 January 2027",
+            "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-02-08",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-09T11:59:00+00:00",
+            "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
+            "evidence": "Camera-Ready Papers 8 February 2027",
+            "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      },
+      "https://wcnc2027.ieee-wcnc.org/authors": {
+        "hash": "ab61a9b31a6ae10ab739bcfc165efefa684b5b1a9e60bd773213c1baf44d1b60",
+        "found": {
+          "single|paper": {
+            "date": "2026-11-09",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-11-10T11:59:00+00:00",
+            "source": "https://wcnc2027.ieee-wcnc.org/authors",
+            "evidence": "Paper Submission Deadline 09 November 2026 (Firm Deadline)",
+            "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-01-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-01-16T11:59:00+00:00",
+            "source": "https://wcnc2027.ieee-wcnc.org/authors",
+            "evidence": "Acceptance Notification 15 January 2027",
+            "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-02-08",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-09T11:59:00+00:00",
+            "source": "https://wcnc2027.ieee-wcnc.org/authors",
+            "evidence": "Camera-Ready Papers 08 February 2027",
+            "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      }
+    },
+    "checked": "2026-11-30T22:33:20.983002+00:00",
+    "status": "ok",
+    "error": "",
+    "initialized": true
+  },
+  "noms-2027-main": {
+    "deadlines": {
+      "single|paper": {
+        "date": "2026-11-30",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-12-01T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors/call-technical-session-paper",
+        "evidence": "Paper registration & submission: 30 November 2026 (firm)",
+        "edition_evidence": "The 2027 IEEE/IFIP Network Operations and Management Symposium (NOMS 2027) will be held 10–14 May 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "single|notification": {
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-16T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors/call-technical-session-paper",
+        "evidence": "Notification of acceptance: 15 February 2027",
+        "edition_evidence": "The 2027 IEEE/IFIP Network Operations and Management Symposium (NOMS 2027) will be held 10–14 May 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "single|camera_ready": {
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-03-01T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors/call-technical-session-paper",
+        "evidence": "Final Camera Ready papers due: 28 February 2027",
+        "edition_evidence": "The 2027 IEEE/IFIP Network Operations and Management Symposium (NOMS 2027) will be held 10–14 May 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      },
+      "technical session papers|paper": {
+        "date": "2026-11-30",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-12-01T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Paper Submission Deadline 30 November 2026 (firm)",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Technical session papers",
+        "cycle": "technical session papers",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "technical session papers|notification": {
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-16T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Notification of Acceptance 15 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Technical session papers",
+        "cycle": "technical session papers",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "technical session papers|camera_ready": {
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-03-01T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Camera-Ready Papers Due 28 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Technical session papers",
+        "cycle": "technical session papers",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      },
+      "experience session papers|paper": {
+        "date": "2026-12-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-12-16T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Paper Submission Deadline 15 December 2026 (Extended)",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Experience session papers",
+        "cycle": "experience session papers",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "experience session papers|notification": {
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-16T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Notification of Acceptance 15 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Experience session papers",
+        "cycle": "experience session papers",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "experience session papers|camera_ready": {
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-03-01T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Camera-Ready Deadline 28 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Experience session papers",
+        "cycle": "experience session papers",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      }
+    },
+    "cache": {
+      "https://noms2027.ieee-noms.org/authors/call-technical-session-paper": {
+        "hash": "c428b7aec67998341549b8f46d6129f6bc4fc9c9fe4b56a43ef1b6ffcc5a229d",
+        "found": {
+          "single|paper": {
+            "date": "2026-11-30",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-12-01T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors/call-technical-session-paper",
+            "evidence": "Paper registration & submission: 30 November 2026 (firm)",
+            "edition_evidence": "The 2027 IEEE/IFIP Network Operations and Management Symposium (NOMS 2027) will be held 10–14 May 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-02-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-16T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors/call-technical-session-paper",
+            "evidence": "Notification of acceptance: 15 February 2027",
+            "edition_evidence": "The 2027 IEEE/IFIP Network Operations and Management Symposium (NOMS 2027) will be held 10–14 May 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-02-28",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-03-01T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors/call-technical-session-paper",
+            "evidence": "Final Camera Ready papers due: 28 February 2027",
+            "edition_evidence": "The 2027 IEEE/IFIP Network Operations and Management Symposium (NOMS 2027) will be held 10–14 May 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      },
+      "https://noms2027.ieee-noms.org/authors": {
+        "hash": "6db48444103a43e1cd56209ffa3bca3dc07261ce6a4772e4a40ce86a15f7552e",
+        "found": {
+          "technical session papers|paper": {
+            "date": "2026-11-30",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-12-01T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Paper Submission Deadline 30 November 2026 (firm)",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Technical session papers",
+            "cycle": "technical session papers",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "technical session papers|notification": {
+            "date": "2027-02-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-16T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Notification of Acceptance 15 February 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Technical session papers",
+            "cycle": "technical session papers",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "technical session papers|camera_ready": {
+            "date": "2027-02-28",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-03-01T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Camera-Ready Papers Due 28 February 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Technical session papers",
+            "cycle": "technical session papers",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          },
+          "experience session papers|paper": {
+            "date": "2026-12-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2026-12-16T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Paper Submission Deadline 15 December 2026 (Extended)",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Experience session papers",
+            "cycle": "experience session papers",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "experience session papers|notification": {
+            "date": "2027-02-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-16T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Notification of Acceptance 15 February 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Experience session papers",
+            "cycle": "experience session papers",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "experience session papers|camera_ready": {
+            "date": "2027-02-28",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-03-01T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Camera-Ready Deadline 28 February 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Experience session papers",
+            "cycle": "experience session papers",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      }
+    },
+    "checked": "2026-11-30T22:33:30.763648+00:00",
+    "status": "ok",
+    "error": "",
+    "initialized": true
+  },
+  "networking-2027-main": {
+    "deadlines": {
+      "single|abstract": {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-01-16T11:59:00+00:00",
+        "source": "https://networking.ifip.org/2027/",
+        "evidence": "Abstract registration 15 January 2027",
+        "edition_evidence": "IFIP Networking 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "abstract",
+        "timezone_assumed": true
+      },
+      "single|paper": {
+        "date": "2027-01-22",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-01-23T11:59:00+00:00",
+        "source": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+        "evidence": "Submission Deadline: January 22, 2027",
+        "edition_evidence": "The International Federation for Information Processing (IFIP) Networking 2027 Conference (IFIP Networking 2027) will be held in Dublin, Ireland, from 13–16 June 2027.",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "single|notification": {
+        "date": "2027-04-09",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-04-10T11:59:00+00:00",
+        "source": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+        "evidence": "Notification of Acceptance: April 09, 2027",
+        "edition_evidence": "The International Federation for Information Processing (IFIP) Networking 2027 Conference (IFIP Networking 2027) will be held in Dublin, Ireland, from 13–16 June 2027.",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "single|camera_ready": {
+        "date": "2027-05-07",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-05-08T11:59:00+00:00",
+        "source": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+        "evidence": "Camera-Ready Submission: May 07, 2027",
+        "edition_evidence": "The International Federation for Information Processing (IFIP) Networking 2027 Conference (IFIP Networking 2027) will be held in Dublin, Ireland, from 13–16 June 2027.",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      }
+    },
+    "cache": {
+      "https://networking.ifip.org/2027/": {
+        "hash": "35ce1cf44025dcf103b3a520690f10e7e4a54453c1e8586d25c2aef8633c4dfd",
+        "found": {
+          "single|abstract": {
+            "date": "2027-01-15",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-01-16T11:59:00+00:00",
+            "source": "https://networking.ifip.org/2027/",
+            "evidence": "Abstract registration 15 January 2027",
+            "edition_evidence": "IFIP Networking 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "abstract",
+            "timezone_assumed": true
+          },
+          "single|paper": {
+            "date": "2027-01-22",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-01-23T11:59:00+00:00",
+            "source": "https://networking.ifip.org/2027/",
+            "evidence": "Paper submission 22 January 2027",
+            "edition_evidence": "IFIP Networking 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-04-09",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-04-10T11:59:00+00:00",
+            "source": "https://networking.ifip.org/2027/",
+            "evidence": "Notification of acceptance 9 April 2027",
+            "edition_evidence": "IFIP Networking 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-05-07",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-05-08T11:59:00+00:00",
+            "source": "https://networking.ifip.org/2027/",
+            "evidence": "Camera-ready papers 7 May 2027",
+            "edition_evidence": "IFIP Networking 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      },
+      "https://networking.ifip.org/2027/index.php/author-info/call-for-papers": {
+        "hash": "05d0076e305481ec6c98564f9cec0109c8629fe479e51e6f8610601f74f699f6",
+        "found": {
+          "single|paper": {
+            "date": "2027-01-22",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-01-23T11:59:00+00:00",
+            "source": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+            "evidence": "Submission Deadline: January 22, 2027",
+            "edition_evidence": "The International Federation for Information Processing (IFIP) Networking 2027 Conference (IFIP Networking 2027) will be held in Dublin, Ireland, from 13–16 June 2027.",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-04-09",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-04-10T11:59:00+00:00",
+            "source": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+            "evidence": "Notification of Acceptance: April 09, 2027",
+            "edition_evidence": "The International Federation for Information Processing (IFIP) Networking 2027 Conference (IFIP Networking 2027) will be held in Dublin, Ireland, from 13–16 June 2027.",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-05-07",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-05-08T11:59:00+00:00",
+            "source": "https://networking.ifip.org/2027/index.php/author-info/call-for-papers",
+            "evidence": "Camera-Ready Submission: May 07, 2027",
+            "edition_evidence": "The International Federation for Information Processing (IFIP) Networking 2027 Conference (IFIP Networking 2027) will be held in Dublin, Ireland, from 13–16 June 2027.",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      }
+    },
+    "checked": "2026-11-30T22:33:41.280336+00:00",
+    "status": "ok",
+    "error": "",
+    "initialized": true
+  }
+}
