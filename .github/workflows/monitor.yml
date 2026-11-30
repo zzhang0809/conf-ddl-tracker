@@ -33,12 +33,19 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           SMTP_FROM: ${{ secrets.SMTP_FROM }}
           SMTP_TO: ${{ secrets.SMTP_TO }}
-      - run: |
+      - name: Save deadline history
+        run: |
           git config user.name 'deadline-tracker[bot]'
           git config user.email 'deadline-tracker@users.noreply.github.com'
-          git add data/
-          git diff --cached --quiet || git commit -m 'Update deadline history'
-          git push
+          git add data/state_v2.json data/history_v2.json
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m 'Update deadline history'
+            git pull --rebase origin main
+            git push origin main
+          fi
       - run: cp -r data docs/data
       - uses: actions/upload-pages-artifact@v3
         with:
