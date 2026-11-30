@@ -1,1 +1,146 @@
-{}
+{
+  "sigcomm-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:10.409593+00:00",
+    "status": "error",
+    "error": "No unambiguous deadlines extracted; check selector or page format"
+  },
+  "mobicom-2027-main": {
+    "deadlines": {
+      "abstract": {
+        "utc": "2026-08-27T11:59:00+00:00",
+        "date": "2026-08-26",
+        "timezone": "AoE",
+        "time": "23:59",
+        "evidence": "Abstract Registration August 26, 2026 23:59 AoE TBD",
+        "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"
+      },
+      "paper": {
+        "utc": "2026-09-03T11:59:00+00:00",
+        "date": "2026-09-02",
+        "timezone": "AoE",
+        "time": "23:59",
+        "evidence": "Paper Submission September 2, 2026 23:59 AoE TBD",
+        "source": "https://www.sigmobile.org/mobicom/2027/cfp.html"
+      }
+    },
+    "checked": "2026-11-30T21:40:10.901360+00:00",
+    "status": "ok",
+    "missing": [
+      "camera_ready",
+      "notification"
+    ]
+  },
+  "infocom-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:11.430574+00:00",
+    "status": "error",
+    "error": "No unambiguous deadlines extracted; check selector or page format"
+  },
+  "conext-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:12.482061+00:00",
+    "status": "error",
+    "error": "No unambiguous deadlines extracted; check selector or page format"
+  },
+  "secon-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:12.824172+00:00",
+    "status": "error",
+    "error": "No unambiguous deadlines extracted; check selector or page format"
+  },
+  "iwqos-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:13.842275+00:00",
+    "status": "error",
+    "error": "401 Client Error: Unauthorized for url: https://iwqos2027.ieee-iwqos.org/"
+  },
+  "lcn-2027-main": {
+    "deadlines": {
+      "notification": {
+        "utc": "2026-06-30T11:59:00+00:00",
+        "date": "2026-06-29",
+        "timezone": "AoE",
+        "time": null,
+        "evidence": "Paper Acceptance Notification: June 29, 2026 (AoE)",
+        "source": "https://www.ieeelcn.org/"
+      }
+    },
+    "checked": "2026-11-30T21:40:14.818271+00:00",
+    "status": "ok",
+    "missing": [
+      "abstract",
+      "camera_ready",
+      "paper"
+    ]
+  },
+  "globecom-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:15.329942+00:00",
+    "status": "error",
+    "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
+  },
+  "icc-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:15.925876+00:00",
+    "status": "error",
+    "error": "No unambiguous deadlines extracted; check selector or page format"
+  },
+  "wcnc-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:16.706283+00:00",
+    "status": "error",
+    "error": "No unambiguous deadlines extracted; check selector or page format"
+  },
+  "noms-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:17.254509+00:00",
+    "status": "error",
+    "error": "No unambiguous deadlines extracted; check selector or page format"
+  },
+  "networking-2027-main": {
+    "deadlines": {
+      "abstract": {
+        "utc": "2027-01-16T11:59:00+00:00",
+        "date": "2027-01-15",
+        "timezone": "AoE",
+        "time": null,
+        "evidence": "Abstract registration 15 January 2027",
+        "source": "https://networking.ifip.org/2027/"
+      },
+      "paper": {
+        "utc": "2027-01-23T11:59:00+00:00",
+        "date": "2027-01-22",
+        "timezone": "AoE",
+        "time": null,
+        "evidence": "Paper submission 22 January 2027",
+        "source": "https://networking.ifip.org/2027/"
+      },
+      "notification": {
+        "utc": "2027-04-10T11:59:00+00:00",
+        "date": "2027-04-09",
+        "timezone": "AoE",
+        "time": null,
+        "evidence": "Notification of acceptance 9 April 2027",
+        "source": "https://networking.ifip.org/2027/"
+      },
+      "camera_ready": {
+        "utc": "2027-05-08T11:59:00+00:00",
+        "date": "2027-05-07",
+        "timezone": "AoE",
+        "time": null,
+        "evidence": "Camera-ready papers 7 May 2027",
+        "source": "https://networking.ifip.org/2027/"
+      }
+    },
+    "checked": "2026-11-30T21:40:18.197977+00:00",
+    "status": "ok",
+    "missing": []
+  },
+  "mswim-2027-main": {
+    "deadlines": {},
+    "checked": "2026-11-30T21:40:18.870906+00:00",
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.mswimconf.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.mswimconf.com'. (_ssl.c:1011)\")))"
+  }
+}
