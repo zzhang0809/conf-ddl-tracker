@@ -2,9 +2,9 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-02T03:19:53.008865+00:00",
+    "checked": "2026-12-03T08:00:59.220609+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
   "mobicom-2027-main": {
     "deadlines": {
@@ -68,7 +68,7 @@
         }
       }
     },
-    "checked": "2026-12-02T03:20:07.357056+00:00",
+    "checked": "2026-12-03T08:01:09.701741+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -135,7 +135,7 @@
         }
       }
     },
-    "checked": "2026-12-02T03:20:07.694076+00:00",
+    "checked": "2026-12-03T08:01:10.188931+00:00",
     "status": "partial",
     "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
     "initialized": true
@@ -150,7 +150,7 @@
         "source": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html",
         "evidence": "Notification of Acceptance: September 10, 2027",
         "edition_evidence": "ACM CoNEXT 2027",
-        "cycle_evidence": "June submission",
+        "cycle_evidence": "June submission:",
         "cycle": "june",
         "kind": "notification",
         "timezone_assumed": true
@@ -163,7 +163,7 @@
         "source": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html",
         "evidence": "Camera Ready for accepted papers: October 11, 2027",
         "edition_evidence": "ACM CoNEXT 2027",
-        "cycle_evidence": "June submission",
+        "cycle_evidence": "June submission:",
         "cycle": "june",
         "kind": "camera_ready",
         "timezone_assumed": true
@@ -171,7 +171,7 @@
     },
     "cache": {
       "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html": {
-        "hash": "c80664da869ec176e4d92a95a07073cf3cee2a7f0dc202a74c0fe4247e4142fb",
+        "hash": "877b5a9b7f3eef2440a3d59415a35b61045dbace86a75c1c586b39676b6bbdd2",
         "found": {
           "june|notification": {
             "date": "2027-09-10",
@@ -181,7 +181,7 @@
             "source": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html",
             "evidence": "Notification of Acceptance: September 10, 2027",
             "edition_evidence": "ACM CoNEXT 2027",
-            "cycle_evidence": "June submission",
+            "cycle_evidence": "June submission:",
             "cycle": "june",
             "kind": "notification",
             "timezone_assumed": true
@@ -194,7 +194,7 @@
             "source": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html",
             "evidence": "Camera Ready for accepted papers: October 11, 2027",
             "edition_evidence": "ACM CoNEXT 2027",
-            "cycle_evidence": "June submission",
+            "cycle_evidence": "June submission:",
             "cycle": "june",
             "kind": "camera_ready",
             "timezone_assumed": true
@@ -202,7 +202,7 @@
         }
       }
     },
-    "checked": "2026-12-02T03:21:06.330736+00:00",
+    "checked": "2026-12-03T08:01:23.477469+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-02T03:21:06.533664+00:00",
+    "checked": "2026-12-03T08:01:25.293871+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -347,14 +347,14 @@
   "lcn-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-02T03:21:13.261639+00:00",
+    "checked": "2026-12-03T08:01:26.409391+00:00",
     "status": "error",
-    "error": "https://www.ieeelcn.org/: ServerError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ServerError; https://www.ieeelcn.org/Author_CfP.html: ServerError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ValueError"
+    "error": "https://www.ieeelcn.org/: ServerError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ValueError; https://www.ieeelcn.org/Author_CfP.html: ServerError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ServerError"
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-02T03:24:20.325430+00:00",
+    "checked": "2026-12-03T08:02:09.118679+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -490,7 +490,7 @@
         }
       }
     },
-    "checked": "2026-12-02T03:24:21.298878+00:00",
+    "checked": "2026-12-03T08:02:09.740867+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -627,7 +627,7 @@
         }
       }
     },
-    "checked": "2026-12-02T03:24:22.957068+00:00",
+    "checked": "2026-12-03T08:02:10.593177+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -881,7 +881,7 @@
         }
       }
     },
-    "checked": "2026-12-02T03:24:24.811804+00:00",
+    "checked": "2026-12-03T08:02:11.329535+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1044,7 +1044,7 @@
         }
       }
     },
-    "checked": "2026-12-02T03:24:26.119127+00:00",
+    "checked": "2026-12-03T08:02:12.251211+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
