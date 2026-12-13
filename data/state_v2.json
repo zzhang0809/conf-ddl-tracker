@@ -2,9 +2,9 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-12T22:36:04.403522+00:00",
+    "checked": "2026-12-13T22:04:37.396786+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
   "mobicom-2027-main": {
     "deadlines": {
@@ -68,7 +68,7 @@
         }
       }
     },
-    "checked": "2026-12-12T22:36:37.728617+00:00",
+    "checked": "2026-12-13T22:04:57.734341+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -135,9 +135,9 @@
         }
       }
     },
-    "checked": "2026-12-12T22:36:38.390602+00:00",
+    "checked": "2026-12-13T22:04:58.199980+00:00",
     "status": "partial",
-    "error": "https://infocom2027.ieee-infocom.org/call-papers: ServerError",
+    "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
     "initialized": true
   },
   "conext-2027-main": {
@@ -202,7 +202,7 @@
         }
       }
     },
-    "checked": "2026-12-12T22:40:03.999251+00:00",
+    "checked": "2026-12-13T22:05:16.470679+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-12T22:40:04.338637+00:00",
+    "checked": "2026-12-13T22:05:16.766826+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -347,14 +347,14 @@
   "lcn-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-12T22:40:06.059264+00:00",
+    "checked": "2026-12-13T22:05:18.525282+00:00",
     "status": "error",
-    "error": "https://www.ieeelcn.org/: ServerError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ServerError; https://www.ieeelcn.org/Author_CfP.html: ServerError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ServerError"
+    "error": "https://www.ieeelcn.org/: ValueError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ValueError; https://www.ieeelcn.org/Author_CfP.html: ServerError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ValueError"
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-12T22:41:51.046991+00:00",
+    "checked": "2026-12-13T22:06:12.502078+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -490,7 +490,7 @@
         }
       }
     },
-    "checked": "2026-12-12T22:41:51.698289+00:00",
+    "checked": "2026-12-13T22:06:13.155789+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -627,7 +627,7 @@
         }
       }
     },
-    "checked": "2026-12-12T22:41:53.589563+00:00",
+    "checked": "2026-12-13T22:06:14.167662+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -881,7 +881,7 @@
         }
       }
     },
-    "checked": "2026-12-12T22:41:54.964706+00:00",
+    "checked": "2026-12-13T22:06:14.813058+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1044,7 +1044,7 @@
         }
       }
     },
-    "checked": "2026-12-12T22:41:56.261599+00:00",
+    "checked": "2026-12-13T22:06:16.284435+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
