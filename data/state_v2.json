@@ -2,7 +2,7 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-13T22:04:37.396786+00:00",
+    "checked": "2026-12-15T02:27:28.749196+00:00",
     "status": "error",
     "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
@@ -68,7 +68,7 @@
         }
       }
     },
-    "checked": "2026-12-13T22:04:57.734341+00:00",
+    "checked": "2026-12-15T02:27:38.893303+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -135,7 +135,7 @@
         }
       }
     },
-    "checked": "2026-12-13T22:04:58.199980+00:00",
+    "checked": "2026-12-15T02:27:39.346966+00:00",
     "status": "partial",
     "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
     "initialized": true
@@ -202,7 +202,7 @@
         }
       }
     },
-    "checked": "2026-12-13T22:05:16.470679+00:00",
+    "checked": "2026-12-15T02:27:52.121636+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-13T22:05:16.766826+00:00",
+    "checked": "2026-12-15T02:27:52.382752+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -347,14 +347,14 @@
   "lcn-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-13T22:05:18.525282+00:00",
+    "checked": "2026-12-15T02:27:53.151103+00:00",
     "status": "error",
-    "error": "https://www.ieeelcn.org/: ValueError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ValueError; https://www.ieeelcn.org/Author_CfP.html: ServerError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ValueError"
+    "error": "https://www.ieeelcn.org/: ValueError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ValueError; https://www.ieeelcn.org/Author_CfP.html: ValueError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ValueError"
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-13T22:06:12.502078+00:00",
+    "checked": "2026-12-15T02:28:38.094891+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -490,7 +490,7 @@
         }
       }
     },
-    "checked": "2026-12-13T22:06:13.155789+00:00",
+    "checked": "2026-12-15T02:28:43.416435+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -627,7 +627,7 @@
         }
       }
     },
-    "checked": "2026-12-13T22:06:14.167662+00:00",
+    "checked": "2026-12-15T02:28:44.268027+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -750,6 +750,149 @@
         "cycle": "experience session papers",
         "kind": "camera_ready",
         "timezone_assumed": true
+      },
+      "technical session|paper": {
+        "date": "2026-11-30",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-12-01T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Paper Submission Deadline 30 November 2026 (firm)",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Technical session papers",
+        "cycle": "technical session",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "technical session|notification": {
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-16T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Notification of Acceptance 15 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Technical session papers",
+        "cycle": "technical session",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "technical session|camera_ready": {
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-03-01T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Camera-Ready Papers Due 28 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Technical session papers",
+        "cycle": "technical session",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      },
+      "experience session|paper": {
+        "date": "2026-12-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2026-12-16T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Paper Submission Deadline 15 December 2026 (Extended)",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Experience session papers",
+        "cycle": "experience session",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "experience session|notification": {
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-16T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Notification of Acceptance 15 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Experience session papers",
+        "cycle": "experience session",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "experience session|camera_ready": {
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-03-01T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Camera-Ready Deadline 28 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Experience session papers",
+        "cycle": "experience session",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      },
+      "dissertation digest|paper": {
+        "date": "2027-01-11",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-01-12T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Paper Submission Deadline 11 January 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Dissertation digest papers",
+        "cycle": "dissertation digest",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "doctoral symposium|paper": {
+        "date": "2027-02-24",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-25T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Paper Submission Deadline 24 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Doctoral symposium papers",
+        "cycle": "doctoral symposium",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "demo|paper": {
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-02-02T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Paper Submission Deadline 1 February 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Demo papers",
+        "cycle": "demo",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "demo|notification": {
+        "date": "2027-03-05",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-03-06T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Notification of Acceptance 05 March 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Demo papers",
+        "cycle": "demo",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "demo|camera_ready": {
+        "date": "2027-03-12",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-03-13T11:59:00+00:00",
+        "source": "https://noms2027.ieee-noms.org/authors",
+        "evidence": "Camera-Ready Paper Due 12 March 2027",
+        "edition_evidence": "IEEE NOMS 2027",
+        "cycle_evidence": "Demo papers",
+        "cycle": "demo",
+        "kind": "camera_ready",
+        "timezone_assumed": true
       }
     },
     "cache": {
@@ -798,9 +941,9 @@
         }
       },
       "https://noms2027.ieee-noms.org/authors": {
-        "hash": "6db48444103a43e1cd56209ffa3bca3dc07261ce6a4772e4a40ce86a15f7552e",
+        "hash": "4583bb638e1685d454fd4ae91691d87be3405a78f8f0cff7779244128e8f247a",
         "found": {
-          "technical session papers|paper": {
+          "technical session|paper": {
             "date": "2026-11-30",
             "time": null,
             "timezone": "AoE",
@@ -809,11 +952,11 @@
             "evidence": "Paper Submission Deadline 30 November 2026 (firm)",
             "edition_evidence": "IEEE NOMS 2027",
             "cycle_evidence": "Technical session papers",
-            "cycle": "technical session papers",
+            "cycle": "technical session",
             "kind": "paper",
             "timezone_assumed": true
           },
-          "technical session papers|notification": {
+          "technical session|notification": {
             "date": "2027-02-15",
             "time": null,
             "timezone": "AoE",
@@ -822,11 +965,11 @@
             "evidence": "Notification of Acceptance 15 February 2027",
             "edition_evidence": "IEEE NOMS 2027",
             "cycle_evidence": "Technical session papers",
-            "cycle": "technical session papers",
+            "cycle": "technical session",
             "kind": "notification",
             "timezone_assumed": true
           },
-          "technical session papers|camera_ready": {
+          "technical session|camera_ready": {
             "date": "2027-02-28",
             "time": null,
             "timezone": "AoE",
@@ -835,11 +978,11 @@
             "evidence": "Camera-Ready Papers Due 28 February 2027",
             "edition_evidence": "IEEE NOMS 2027",
             "cycle_evidence": "Technical session papers",
-            "cycle": "technical session papers",
+            "cycle": "technical session",
             "kind": "camera_ready",
             "timezone_assumed": true
           },
-          "experience session papers|paper": {
+          "experience session|paper": {
             "date": "2026-12-15",
             "time": null,
             "timezone": "AoE",
@@ -848,11 +991,11 @@
             "evidence": "Paper Submission Deadline 15 December 2026 (Extended)",
             "edition_evidence": "IEEE NOMS 2027",
             "cycle_evidence": "Experience session papers",
-            "cycle": "experience session papers",
+            "cycle": "experience session",
             "kind": "paper",
             "timezone_assumed": true
           },
-          "experience session papers|notification": {
+          "experience session|notification": {
             "date": "2027-02-15",
             "time": null,
             "timezone": "AoE",
@@ -861,11 +1004,11 @@
             "evidence": "Notification of Acceptance 15 February 2027",
             "edition_evidence": "IEEE NOMS 2027",
             "cycle_evidence": "Experience session papers",
-            "cycle": "experience session papers",
+            "cycle": "experience session",
             "kind": "notification",
             "timezone_assumed": true
           },
-          "experience session papers|camera_ready": {
+          "experience session|camera_ready": {
             "date": "2027-02-28",
             "time": null,
             "timezone": "AoE",
@@ -874,14 +1017,79 @@
             "evidence": "Camera-Ready Deadline 28 February 2027",
             "edition_evidence": "IEEE NOMS 2027",
             "cycle_evidence": "Experience session papers",
-            "cycle": "experience session papers",
+            "cycle": "experience session",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          },
+          "dissertation digest|paper": {
+            "date": "2027-01-11",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-01-12T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Paper Submission Deadline 11 January 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Dissertation digest papers",
+            "cycle": "dissertation digest",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "doctoral symposium|paper": {
+            "date": "2027-02-24",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-25T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Paper Submission Deadline 24 February 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Doctoral symposium papers",
+            "cycle": "doctoral symposium",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "demo|paper": {
+            "date": "2027-02-01",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-02-02T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Paper Submission Deadline 1 February 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Demo papers",
+            "cycle": "demo",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "demo|notification": {
+            "date": "2027-03-05",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-03-06T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Notification of Acceptance 05 March 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Demo papers",
+            "cycle": "demo",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "demo|camera_ready": {
+            "date": "2027-03-12",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-03-13T11:59:00+00:00",
+            "source": "https://noms2027.ieee-noms.org/authors",
+            "evidence": "Camera-Ready Paper Due 12 March 2027",
+            "edition_evidence": "IEEE NOMS 2027",
+            "cycle_evidence": "Demo papers",
+            "cycle": "demo",
             "kind": "camera_ready",
             "timezone_assumed": true
           }
         }
       }
     },
-    "checked": "2026-12-13T22:06:14.813058+00:00",
+    "checked": "2026-12-15T02:28:45.002819+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1044,7 +1252,7 @@
         }
       }
     },
-    "checked": "2026-12-13T22:06:16.284435+00:00",
+    "checked": "2026-12-15T02:28:50.170354+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
