@@ -2,7 +2,7 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-15T02:27:28.749196+00:00",
+    "checked": "2026-12-16T02:31:48.445571+00:00",
     "status": "error",
     "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
@@ -68,7 +68,7 @@
         }
       }
     },
-    "checked": "2026-12-15T02:27:38.893303+00:00",
+    "checked": "2026-12-16T02:31:57.588723+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -135,7 +135,7 @@
         }
       }
     },
-    "checked": "2026-12-15T02:27:39.346966+00:00",
+    "checked": "2026-12-16T02:31:58.032715+00:00",
     "status": "partial",
     "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
     "initialized": true
@@ -202,7 +202,7 @@
         }
       }
     },
-    "checked": "2026-12-15T02:27:52.121636+00:00",
+    "checked": "2026-12-16T02:32:11.132474+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-15T02:27:52.382752+00:00",
+    "checked": "2026-12-16T02:32:11.337183+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -347,14 +347,14 @@
   "lcn-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-15T02:27:53.151103+00:00",
+    "checked": "2026-12-16T02:32:12.915061+00:00",
     "status": "error",
-    "error": "https://www.ieeelcn.org/: ValueError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ValueError; https://www.ieeelcn.org/Author_CfP.html: ValueError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ValueError"
+    "error": "HTTPSConnectionPool(host='www.ieeelcn.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ieeelcn.org', port=443) at 0x708f8ab7fb30>, 'Connection to www.ieeelcn.org timed out. (connect timeout=30)'))"
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-15T02:28:38.094891+00:00",
+    "checked": "2026-12-16T02:32:43.122499+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -490,7 +490,7 @@
         }
       }
     },
-    "checked": "2026-12-15T02:28:43.416435+00:00",
+    "checked": "2026-12-16T02:32:44.070430+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -627,7 +627,7 @@
         }
       }
     },
-    "checked": "2026-12-15T02:28:44.268027+00:00",
+    "checked": "2026-12-16T02:32:45.596529+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1089,7 +1089,7 @@
         }
       }
     },
-    "checked": "2026-12-15T02:28:45.002819+00:00",
+    "checked": "2026-12-16T02:32:46.767463+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1252,7 +1252,7 @@
         }
       }
     },
-    "checked": "2026-12-15T02:28:50.170354+00:00",
+    "checked": "2026-12-16T02:32:47.902440+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
