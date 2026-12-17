@@ -2,9 +2,9 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-16T17:28:15.615885+00:00",
+    "checked": "2026-12-17T13:38:26.233197+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
   "mobicom-2027-main": {
     "deadlines": {
@@ -68,7 +68,7 @@
         }
       }
     },
-    "checked": "2026-12-16T17:28:35.639871+00:00",
+    "checked": "2026-12-17T13:38:38.758847+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -135,7 +135,7 @@
         }
       }
     },
-    "checked": "2026-12-16T17:28:36.091279+00:00",
+    "checked": "2026-12-17T13:38:39.090328+00:00",
     "status": "partial",
     "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
     "initialized": true
@@ -202,7 +202,7 @@
         }
       }
     },
-    "checked": "2026-12-16T17:31:42.923584+00:00",
+    "checked": "2026-12-17T13:39:02.926943+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -339,22 +339,108 @@
         }
       }
     },
-    "checked": "2026-12-16T17:31:43.197864+00:00",
+    "checked": "2026-12-17T13:39:03.182344+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
   },
   "lcn-2027-main": {
-    "deadlines": {},
-    "cache": {},
-    "checked": "2026-12-16T17:31:44.877421+00:00",
-    "status": "error",
-    "error": "https://www.ieeelcn.org/: ValueError; https://www.ieeelcn.org/LCN2027-CfP.pdf: ValueError; https://www.ieeelcn.org/Author_CfP.html: ValueError; https://www.ieeelcn.org/LCN2026-CfP.pdf: ServerError"
+    "deadlines": {
+      "single|paper": {
+        "date": "2027-05-02",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-05-03T11:59:00+00:00",
+        "source": "https://www.ieeelcn.org/",
+        "evidence": "Paper Submission: May 2, 2027",
+        "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "paper",
+        "timezone_assumed": true
+      },
+      "single|notification": {
+        "date": "2027-07-11",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-07-12T11:59:00+00:00",
+        "source": "https://www.ieeelcn.org/",
+        "evidence": "Paper Acceptance Notification: July 11, 2027",
+        "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "notification",
+        "timezone_assumed": true
+      },
+      "single|camera_ready": {
+        "date": "2027-08-08",
+        "time": null,
+        "timezone": "AoE",
+        "utc": "2027-08-09T11:59:00+00:00",
+        "source": "https://www.ieeelcn.org/",
+        "evidence": "Camera-Ready Paper Due: August 8, 2027",
+        "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+        "cycle_evidence": "",
+        "cycle": "single",
+        "kind": "camera_ready",
+        "timezone_assumed": true
+      }
+    },
+    "cache": {
+      "https://www.ieeelcn.org/": {
+        "hash": "db07f0e8ca233a387005ff356a9750469bc5eca988e71d1aaa4e7da3dd3cdbc1",
+        "found": {
+          "single|paper": {
+            "date": "2027-05-02",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-05-03T11:59:00+00:00",
+            "source": "https://www.ieeelcn.org/",
+            "evidence": "Paper Submission: May 2, 2027",
+            "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "paper",
+            "timezone_assumed": true
+          },
+          "single|notification": {
+            "date": "2027-07-11",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-07-12T11:59:00+00:00",
+            "source": "https://www.ieeelcn.org/",
+            "evidence": "Paper Acceptance Notification: July 11, 2027",
+            "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "notification",
+            "timezone_assumed": true
+          },
+          "single|camera_ready": {
+            "date": "2027-08-08",
+            "time": null,
+            "timezone": "AoE",
+            "utc": "2027-08-09T11:59:00+00:00",
+            "source": "https://www.ieeelcn.org/",
+            "evidence": "Camera-Ready Paper Due: August 8, 2027",
+            "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+            "cycle_evidence": "",
+            "cycle": "single",
+            "kind": "camera_ready",
+            "timezone_assumed": true
+          }
+        }
+      }
+    },
+    "checked": "2026-12-17T13:39:04.525662+00:00",
+    "status": "ok",
+    "error": "",
+    "initialized": true
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-16T17:36:29.220834+00:00",
+    "checked": "2026-12-17T13:39:06.022876+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -490,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-16T17:36:30.420841+00:00",
+    "checked": "2026-12-17T13:39:06.473976+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -627,7 +713,7 @@
         }
       }
     },
-    "checked": "2026-12-16T17:36:32.262580+00:00",
+    "checked": "2026-12-17T13:39:07.598820+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1089,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-16T17:36:33.858075+00:00",
+    "checked": "2026-12-17T13:39:08.521639+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1252,7 +1338,7 @@
         }
       }
     },
-    "checked": "2026-12-16T17:36:35.771327+00:00",
+    "checked": "2026-12-17T13:39:09.380340+00:00",
     "status": "ok",
     "error": "",
     "initialized": true

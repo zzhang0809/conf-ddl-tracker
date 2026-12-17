@@ -856,5 +856,71 @@
     },
     "observed": "2026-12-15T02:28:50.168060+00:00",
     "notified": false
+  },
+  {
+    "id": "c63fc23b9f363ae332bfcca40c89996cd977f06076438c3f96c163997c310c2c",
+    "conference": "lcn-2027-main",
+    "kind": "single|paper",
+    "change": "announced",
+    "old": null,
+    "new": {
+      "date": "2027-05-02",
+      "time": null,
+      "timezone": "AoE",
+      "utc": "2027-05-03T11:59:00+00:00",
+      "source": "https://www.ieeelcn.org/",
+      "evidence": "Paper Submission: May 2, 2027",
+      "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+      "cycle_evidence": "",
+      "cycle": "single",
+      "kind": "paper",
+      "timezone_assumed": true
+    },
+    "observed": "2026-12-17T13:39:06.018751+00:00",
+    "notified": true
+  },
+  {
+    "id": "80dd7a2eabb15f94af6dd0fd7e3378410ece7740c3f8f6f792695bfc4415befc",
+    "conference": "lcn-2027-main",
+    "kind": "single|notification",
+    "change": "announced",
+    "old": null,
+    "new": {
+      "date": "2027-07-11",
+      "time": null,
+      "timezone": "AoE",
+      "utc": "2027-07-12T11:59:00+00:00",
+      "source": "https://www.ieeelcn.org/",
+      "evidence": "Paper Acceptance Notification: July 11, 2027",
+      "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+      "cycle_evidence": "",
+      "cycle": "single",
+      "kind": "notification",
+      "timezone_assumed": true
+    },
+    "observed": "2026-12-17T13:39:06.018763+00:00",
+    "notified": true
+  },
+  {
+    "id": "e27b6867753f9a79e6df1ce8a4c93d0c8476a29ad899d87d9ad5fdd46ee15161",
+    "conference": "lcn-2027-main",
+    "kind": "single|camera_ready",
+    "change": "announced",
+    "old": null,
+    "new": {
+      "date": "2027-08-08",
+      "time": null,
+      "timezone": "AoE",
+      "utc": "2027-08-09T11:59:00+00:00",
+      "source": "https://www.ieeelcn.org/",
+      "evidence": "Camera-Ready Paper Due: August 8, 2027",
+      "edition_evidence": "The 52nd IEEE Conference on Local Computer Networks (LCN) October 18-21, 2027",
+      "cycle_evidence": "",
+      "cycle": "single",
+      "kind": "camera_ready",
+      "timezone_assumed": true
+    },
+    "observed": "2026-12-17T13:39:06.018770+00:00",
+    "notified": true
   }
 ]
