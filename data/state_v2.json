@@ -2,9 +2,9 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-20T12:45:25.212275+00:00",
+    "checked": "2026-12-21T15:57:04.172866+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
   },
   "mobicom-2027-main": {
     "deadlines": {
@@ -68,9 +68,9 @@
         }
       }
     },
-    "checked": "2026-12-20T12:46:14.926495+00:00",
+    "checked": "2026-12-21T15:57:10.989736+00:00",
     "status": "error",
-    "error": "https://www.sigmobile.org/mobicom/2027/cfp.html: ValueError",
+    "error": "https://www.sigmobile.org/mobicom/2027/cfp.html: ServerError",
     "initialized": true
   },
   "infocom-2027-main": {
@@ -135,9 +135,9 @@
         }
       }
     },
-    "checked": "2026-12-20T12:46:24.714992+00:00",
+    "checked": "2026-12-21T15:57:20.988596+00:00",
     "status": "partial",
-    "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
+    "error": "https://infocom2027.ieee-infocom.org/call-papers: ServerError",
     "initialized": true
   },
   "conext-2027-main": {
@@ -202,9 +202,9 @@
         }
       }
     },
-    "checked": "2026-12-20T12:46:42.402510+00:00",
+    "checked": "2026-12-21T15:57:33.570570+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html: ValueError",
+    "error": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html: ServerError",
     "initialized": true
   },
   "secon-2027-main": {
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-20T12:47:13.803915+00:00",
+    "checked": "2026-12-21T15:57:40.799115+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -432,15 +432,15 @@
         }
       }
     },
-    "checked": "2026-12-20T12:47:14.710577+00:00",
+    "checked": "2026-12-21T15:57:41.915669+00:00",
     "status": "error",
-    "error": "https://www.ieeelcn.org/: ValueError",
+    "error": "https://www.ieeelcn.org/: ServerError",
     "initialized": true
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-20T12:48:01.486651+00:00",
+    "checked": "2026-12-21T15:58:01.936426+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -576,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-20T12:48:02.212339+00:00",
+    "checked": "2026-12-21T15:58:02.549660+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -713,7 +713,7 @@
         }
       }
     },
-    "checked": "2026-12-20T12:48:03.145656+00:00",
+    "checked": "2026-12-21T15:58:03.546416+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1175,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-20T12:48:03.718310+00:00",
+    "checked": "2026-12-21T15:58:04.143795+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1338,7 +1338,7 @@
         }
       }
     },
-    "checked": "2026-12-20T12:48:04.443514+00:00",
+    "checked": "2026-12-21T15:58:04.864767+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
