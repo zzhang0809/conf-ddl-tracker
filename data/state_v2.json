@@ -2,7 +2,7 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-21T15:57:04.172866+00:00",
+    "checked": "2026-12-22T14:28:20.413955+00:00",
     "status": "error",
     "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
   },
@@ -68,9 +68,9 @@
         }
       }
     },
-    "checked": "2026-12-21T15:57:10.989736+00:00",
-    "status": "error",
-    "error": "https://www.sigmobile.org/mobicom/2027/cfp.html: ServerError",
+    "checked": "2026-12-22T14:28:32.725954+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "infocom-2027-main": {
@@ -135,9 +135,9 @@
         }
       }
     },
-    "checked": "2026-12-21T15:57:20.988596+00:00",
+    "checked": "2026-12-22T14:28:33.030283+00:00",
     "status": "partial",
-    "error": "https://infocom2027.ieee-infocom.org/call-papers: ServerError",
+    "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
     "initialized": true
   },
   "conext-2027-main": {
@@ -202,9 +202,9 @@
         }
       }
     },
-    "checked": "2026-12-21T15:57:33.570570+00:00",
-    "status": "error",
-    "error": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html: ServerError",
+    "checked": "2026-12-22T14:30:12.579461+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "secon-2027-main": {
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-21T15:57:40.799115+00:00",
+    "checked": "2026-12-22T14:30:12.690087+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -432,15 +432,15 @@
         }
       }
     },
-    "checked": "2026-12-21T15:57:41.915669+00:00",
-    "status": "error",
-    "error": "https://www.ieeelcn.org/: ServerError",
+    "checked": "2026-12-22T14:30:17.836549+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-21T15:58:01.936426+00:00",
+    "checked": "2026-12-22T14:30:18.209948+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -576,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-21T15:58:02.549660+00:00",
+    "checked": "2026-12-22T14:30:21.974548+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -588,8 +588,8 @@
         "time": null,
         "timezone": "AoE",
         "utc": "2026-11-10T11:59:00+00:00",
-        "source": "https://wcnc2027.ieee-wcnc.org/authors",
-        "evidence": "Paper Submission Deadline 09 November 2026 (Firm Deadline)",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
+        "evidence": "Paper Submission Deadline 9 November 2026",
         "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
         "cycle_evidence": "",
         "cycle": "single",
@@ -601,7 +601,7 @@
         "time": null,
         "timezone": "AoE",
         "utc": "2027-01-16T11:59:00+00:00",
-        "source": "https://wcnc2027.ieee-wcnc.org/authors",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
         "evidence": "Acceptance Notification 15 January 2027",
         "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
         "cycle_evidence": "",
@@ -614,8 +614,8 @@
         "time": null,
         "timezone": "AoE",
         "utc": "2027-02-09T11:59:00+00:00",
-        "source": "https://wcnc2027.ieee-wcnc.org/authors",
-        "evidence": "Camera-Ready Papers 08 February 2027",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
+        "evidence": "Camera-Ready Papers 8 February 2027",
         "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
         "cycle_evidence": "",
         "cycle": "single",
@@ -713,9 +713,9 @@
         }
       }
     },
-    "checked": "2026-12-21T15:58:03.546416+00:00",
-    "status": "ok",
-    "error": "",
+    "checked": "2026-12-22T14:30:27.495392+00:00",
+    "status": "partial",
+    "error": "https://wcnc2027.ieee-wcnc.org/authors: ServerError",
     "initialized": true
   },
   "noms-2027-main": {
@@ -1175,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-21T15:58:04.143795+00:00",
+    "checked": "2026-12-22T14:30:38.879046+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1338,9 +1338,9 @@
         }
       }
     },
-    "checked": "2026-12-21T15:58:04.864767+00:00",
-    "status": "ok",
-    "error": "",
+    "checked": "2026-12-22T14:30:39.935248+00:00",
+    "status": "partial",
+    "error": "https://networking.ifip.org/2027/: ServerError",
     "initialized": true
   }
 }
