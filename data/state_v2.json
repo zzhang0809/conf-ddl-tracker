@@ -2,9 +2,9 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-22T14:28:20.413955+00:00",
+    "checked": "2026-12-23T14:12:13.200503+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
   "mobicom-2027-main": {
     "deadlines": {
@@ -68,9 +68,9 @@
         }
       }
     },
-    "checked": "2026-12-22T14:28:32.725954+00:00",
-    "status": "ok",
-    "error": "",
+    "checked": "2026-12-23T14:12:22.795594+00:00",
+    "status": "error",
+    "error": "https://www.sigmobile.org/mobicom/2027/cfp.html: ValueError",
     "initialized": true
   },
   "infocom-2027-main": {
@@ -135,9 +135,9 @@
         }
       }
     },
-    "checked": "2026-12-22T14:28:33.030283+00:00",
+    "checked": "2026-12-23T14:12:33.291125+00:00",
     "status": "partial",
-    "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
+    "error": "https://infocom2027.ieee-infocom.org/call-papers: ServerError",
     "initialized": true
   },
   "conext-2027-main": {
@@ -202,20 +202,20 @@
         }
       }
     },
-    "checked": "2026-12-22T14:30:12.579461+00:00",
-    "status": "ok",
-    "error": "",
+    "checked": "2026-12-23T14:13:06.799039+00:00",
+    "status": "error",
+    "error": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html: ValueError",
     "initialized": true
   },
   "secon-2027-main": {
     "deadlines": {
       "single|paper": {
-        "date": "2026-12-22",
+        "date": "2026-12-26",
         "time": null,
         "timezone": "AoE",
-        "utc": "2026-12-23T11:59:00+00:00",
+        "utc": "2026-12-27T11:59:00+00:00",
         "source": "https://secon2027.ieee-secon.org/authors",
-        "evidence": "Paper Submission Deadline 22 December 2026 (Deadline Extended)",
+        "evidence": "Paper Submission Deadline 26 December 2026 (Final Deadline Extended)",
         "edition_evidence": "IEEE SECON 2027",
         "cycle_evidence": "",
         "cycle": "single",
@@ -251,15 +251,15 @@
     },
     "cache": {
       "https://secon2027.ieee-secon.org/call-papers": {
-        "hash": "38fce478c9802a084d1357fe2ebb706563d78beaf66ee0e358b17af084ef1808",
+        "hash": "cd78e0d833927c773e55d52b049dd1d8f9882fe7d249858cb76330b9c7c6da9d",
         "found": {
           "single|paper": {
-            "date": "2026-12-22",
+            "date": "2026-12-26",
             "time": null,
             "timezone": "AoE",
-            "utc": "2026-12-23T11:59:00+00:00",
+            "utc": "2026-12-27T11:59:00+00:00",
             "source": "https://secon2027.ieee-secon.org/call-papers",
-            "evidence": "Paper Submission Deadline 22 December 2026",
+            "evidence": "Paper Submission Deadline 26 December 2026 Final Deadline Extended",
             "edition_evidence": "IEEE SECON 2027",
             "cycle_evidence": "",
             "cycle": "single",
@@ -295,15 +295,15 @@
         }
       },
       "https://secon2027.ieee-secon.org/authors": {
-        "hash": "cac44d995fce7312c07f4ebb8b443c0b7e8c7ec15b91aa39a517c69b4d8eb4a9",
+        "hash": "cc0c55b4b6a0f5f31e04fbca20b566db7fc91847ff0d3b7dda5e342fc9309a7c",
         "found": {
           "single|paper": {
-            "date": "2026-12-22",
+            "date": "2026-12-26",
             "time": null,
             "timezone": "AoE",
-            "utc": "2026-12-23T11:59:00+00:00",
+            "utc": "2026-12-27T11:59:00+00:00",
             "source": "https://secon2027.ieee-secon.org/authors",
-            "evidence": "Paper Submission Deadline 22 December 2026 (Deadline Extended)",
+            "evidence": "Paper Submission Deadline 26 December 2026 (Final Deadline Extended)",
             "edition_evidence": "IEEE SECON 2027",
             "cycle_evidence": "",
             "cycle": "single",
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-22T14:30:12.690087+00:00",
+    "checked": "2026-12-23T14:13:15.614024+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -432,15 +432,15 @@
         }
       }
     },
-    "checked": "2026-12-22T14:30:17.836549+00:00",
-    "status": "ok",
-    "error": "",
+    "checked": "2026-12-23T14:13:43.368689+00:00",
+    "status": "error",
+    "error": "https://www.ieeelcn.org/: ServerError",
     "initialized": true
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-22T14:30:18.209948+00:00",
+    "checked": "2026-12-23T14:13:49.240364+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -576,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-22T14:30:21.974548+00:00",
+    "checked": "2026-12-23T14:13:49.982709+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -588,8 +588,8 @@
         "time": null,
         "timezone": "AoE",
         "utc": "2026-11-10T11:59:00+00:00",
-        "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
-        "evidence": "Paper Submission Deadline 9 November 2026",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors",
+        "evidence": "Paper Submission Deadline 09 November 2026 (Firm Deadline)",
         "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
         "cycle_evidence": "",
         "cycle": "single",
@@ -601,7 +601,7 @@
         "time": null,
         "timezone": "AoE",
         "utc": "2027-01-16T11:59:00+00:00",
-        "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors",
         "evidence": "Acceptance Notification 15 January 2027",
         "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
         "cycle_evidence": "",
@@ -614,8 +614,8 @@
         "time": null,
         "timezone": "AoE",
         "utc": "2027-02-09T11:59:00+00:00",
-        "source": "https://wcnc2027.ieee-wcnc.org/authors/call-papers",
-        "evidence": "Camera-Ready Papers 8 February 2027",
+        "source": "https://wcnc2027.ieee-wcnc.org/authors",
+        "evidence": "Camera-Ready Papers 08 February 2027",
         "edition_evidence": "IEEE Wireless Communications and Networking Conference (WCNC) 2027",
         "cycle_evidence": "",
         "cycle": "single",
@@ -669,7 +669,7 @@
         }
       },
       "https://wcnc2027.ieee-wcnc.org/authors": {
-        "hash": "ab61a9b31a6ae10ab739bcfc165efefa684b5b1a9e60bd773213c1baf44d1b60",
+        "hash": "3f2c6a8e0eaecee4d5f61149bc592a5002a927d65fa3ae12fae90fc06cd9526c",
         "found": {
           "single|paper": {
             "date": "2026-11-09",
@@ -713,9 +713,9 @@
         }
       }
     },
-    "checked": "2026-12-22T14:30:27.495392+00:00",
-    "status": "partial",
-    "error": "https://wcnc2027.ieee-wcnc.org/authors: ServerError",
+    "checked": "2026-12-23T14:13:50.748835+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "noms-2027-main": {
@@ -1175,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-22T14:30:38.879046+00:00",
+    "checked": "2026-12-23T14:14:01.677923+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1189,7 +1189,7 @@
         "utc": "2027-01-16T11:59:00+00:00",
         "source": "https://networking.ifip.org/2027/",
         "evidence": "Abstract registration 15 January 2027",
-        "edition_evidence": "IFIP Networking 2027",
+        "edition_evidence": "IFIP Networking 2027 13–16 June 2027 University College Dublin, Dublin, Ireland",
         "cycle_evidence": "",
         "cycle": "single",
         "kind": "abstract",
@@ -1237,7 +1237,7 @@
     },
     "cache": {
       "https://networking.ifip.org/2027/": {
-        "hash": "35ce1cf44025dcf103b3a520690f10e7e4a54453c1e8586d25c2aef8633c4dfd",
+        "hash": "be9f97736d0307e120793a0b67d246a5f3f3f40849a9b56828d73bd0821de40b",
         "found": {
           "single|abstract": {
             "date": "2027-01-15",
@@ -1246,7 +1246,7 @@
             "utc": "2027-01-16T11:59:00+00:00",
             "source": "https://networking.ifip.org/2027/",
             "evidence": "Abstract registration 15 January 2027",
-            "edition_evidence": "IFIP Networking 2027",
+            "edition_evidence": "IFIP Networking 2027 13–16 June 2027 University College Dublin, Dublin, Ireland",
             "cycle_evidence": "",
             "cycle": "single",
             "kind": "abstract",
@@ -1259,7 +1259,7 @@
             "utc": "2027-01-23T11:59:00+00:00",
             "source": "https://networking.ifip.org/2027/",
             "evidence": "Paper submission 22 January 2027",
-            "edition_evidence": "IFIP Networking 2027",
+            "edition_evidence": "IFIP Networking 2027 13–16 June 2027 University College Dublin, Dublin, Ireland",
             "cycle_evidence": "",
             "cycle": "single",
             "kind": "paper",
@@ -1272,7 +1272,7 @@
             "utc": "2027-04-10T11:59:00+00:00",
             "source": "https://networking.ifip.org/2027/",
             "evidence": "Notification of acceptance 9 April 2027",
-            "edition_evidence": "IFIP Networking 2027",
+            "edition_evidence": "IFIP Networking 2027 13–16 June 2027 University College Dublin, Dublin, Ireland",
             "cycle_evidence": "",
             "cycle": "single",
             "kind": "notification",
@@ -1285,7 +1285,7 @@
             "utc": "2027-05-08T11:59:00+00:00",
             "source": "https://networking.ifip.org/2027/",
             "evidence": "Camera-ready papers 7 May 2027",
-            "edition_evidence": "IFIP Networking 2027",
+            "edition_evidence": "IFIP Networking 2027 13–16 June 2027 University College Dublin, Dublin, Ireland",
             "cycle_evidence": "",
             "cycle": "single",
             "kind": "camera_ready",
@@ -1338,9 +1338,9 @@
         }
       }
     },
-    "checked": "2026-12-22T14:30:39.935248+00:00",
-    "status": "partial",
-    "error": "https://networking.ifip.org/2027/: ServerError",
+    "checked": "2026-12-23T14:14:02.472903+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   }
 }

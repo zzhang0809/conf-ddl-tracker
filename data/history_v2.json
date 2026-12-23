@@ -922,5 +922,39 @@
     },
     "observed": "2026-12-17T13:39:06.018770+00:00",
     "notified": true
+  },
+  {
+    "id": "2b47ffb986f3018c8136597eb0b1a3c29c33dc856e6bd131d778ef1a2f1624ba",
+    "conference": "secon-2027-main",
+    "kind": "single|paper",
+    "change": "extended",
+    "old": {
+      "date": "2026-12-22",
+      "time": null,
+      "timezone": "AoE",
+      "utc": "2026-12-23T11:59:00+00:00",
+      "source": "https://secon2027.ieee-secon.org/authors",
+      "evidence": "Paper Submission Deadline 22 December 2026 (Deadline Extended)",
+      "edition_evidence": "IEEE SECON 2027",
+      "cycle_evidence": "",
+      "cycle": "single",
+      "kind": "paper",
+      "timezone_assumed": true
+    },
+    "new": {
+      "date": "2026-12-26",
+      "time": null,
+      "timezone": "AoE",
+      "utc": "2026-12-27T11:59:00+00:00",
+      "source": "https://secon2027.ieee-secon.org/authors",
+      "evidence": "Paper Submission Deadline 26 December 2026 (Final Deadline Extended)",
+      "edition_evidence": "IEEE SECON 2027",
+      "cycle_evidence": "",
+      "cycle": "single",
+      "kind": "paper",
+      "timezone_assumed": true
+    },
+    "observed": "2026-12-23T14:13:43.366720+00:00",
+    "notified": false
   }
 ]
