@@ -2,9 +2,9 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-23T14:12:13.200503+00:00",
+    "checked": "2026-12-24T14:14:13.600124+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
   },
   "mobicom-2027-main": {
     "deadlines": {
@@ -68,9 +68,9 @@
         }
       }
     },
-    "checked": "2026-12-23T14:12:22.795594+00:00",
-    "status": "error",
-    "error": "https://www.sigmobile.org/mobicom/2027/cfp.html: ValueError",
+    "checked": "2026-12-24T14:14:20.281204+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "infocom-2027-main": {
@@ -135,9 +135,9 @@
         }
       }
     },
-    "checked": "2026-12-23T14:12:33.291125+00:00",
+    "checked": "2026-12-24T14:14:20.665702+00:00",
     "status": "partial",
-    "error": "https://infocom2027.ieee-infocom.org/call-papers: ServerError",
+    "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
     "initialized": true
   },
   "conext-2027-main": {
@@ -202,9 +202,9 @@
         }
       }
     },
-    "checked": "2026-12-23T14:13:06.799039+00:00",
-    "status": "error",
-    "error": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html: ValueError",
+    "checked": "2026-12-24T14:14:42.030531+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "secon-2027-main": {
@@ -215,7 +215,7 @@
         "timezone": "AoE",
         "utc": "2026-12-27T11:59:00+00:00",
         "source": "https://secon2027.ieee-secon.org/authors",
-        "evidence": "Paper Submission Deadline 26 December 2026 (Final Deadline Extended)",
+        "evidence": "Paper Submission Deadline 26 December 2026",
         "edition_evidence": "IEEE SECON 2027",
         "cycle_evidence": "",
         "cycle": "single",
@@ -251,7 +251,7 @@
     },
     "cache": {
       "https://secon2027.ieee-secon.org/call-papers": {
-        "hash": "cd78e0d833927c773e55d52b049dd1d8f9882fe7d249858cb76330b9c7c6da9d",
+        "hash": "598e5d9b0d0c921ce5ddfdcb30b0f888a0e6fcfac2d3f228468b5a4c28a92270",
         "found": {
           "single|paper": {
             "date": "2026-12-26",
@@ -259,7 +259,7 @@
             "timezone": "AoE",
             "utc": "2026-12-27T11:59:00+00:00",
             "source": "https://secon2027.ieee-secon.org/call-papers",
-            "evidence": "Paper Submission Deadline 26 December 2026 Final Deadline Extended",
+            "evidence": "Paper Submission Deadline 26 December 2026",
             "edition_evidence": "IEEE SECON 2027",
             "cycle_evidence": "",
             "cycle": "single",
@@ -295,7 +295,7 @@
         }
       },
       "https://secon2027.ieee-secon.org/authors": {
-        "hash": "cc0c55b4b6a0f5f31e04fbca20b566db7fc91847ff0d3b7dda5e342fc9309a7c",
+        "hash": "047ab7a76069365e18d52598e8bf3d1878a6774d596fe206100f152461851014",
         "found": {
           "single|paper": {
             "date": "2026-12-26",
@@ -303,7 +303,7 @@
             "timezone": "AoE",
             "utc": "2026-12-27T11:59:00+00:00",
             "source": "https://secon2027.ieee-secon.org/authors",
-            "evidence": "Paper Submission Deadline 26 December 2026 (Final Deadline Extended)",
+            "evidence": "Paper Submission Deadline 26 December 2026",
             "edition_evidence": "IEEE SECON 2027",
             "cycle_evidence": "",
             "cycle": "single",
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-23T14:13:15.614024+00:00",
+    "checked": "2026-12-24T14:14:42.317345+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -432,15 +432,15 @@
         }
       }
     },
-    "checked": "2026-12-23T14:13:43.368689+00:00",
-    "status": "error",
-    "error": "https://www.ieeelcn.org/: ServerError",
+    "checked": "2026-12-24T14:14:48.684288+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-23T14:13:49.240364+00:00",
+    "checked": "2026-12-24T14:14:48.933443+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -452,7 +452,7 @@
         "timezone": "AoE",
         "utc": "2026-10-31T11:59:00+00:00",
         "source": "https://icc2027.ieee-icc.org/authors",
-        "evidence": "Paper Submission Deadline 30 October 2026",
+        "evidence": "Paper Submission Deadline 30 October 2026 (Firm Deadline)",
         "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
         "cycle_evidence": "",
         "cycle": "single",
@@ -532,7 +532,7 @@
         }
       },
       "https://icc2027.ieee-icc.org/authors": {
-        "hash": "6163fceb443138fe857d8e2da6f69f68571c1de1d17422dc7092bec4043664fb",
+        "hash": "49d2ae2ad0eda9b6bfdb888fa8df07045b4f2d399aea16cea1d68ba2892c0c33",
         "found": {
           "single|paper": {
             "date": "2026-10-30",
@@ -540,7 +540,7 @@
             "timezone": "AoE",
             "utc": "2026-10-31T11:59:00+00:00",
             "source": "https://icc2027.ieee-icc.org/authors",
-            "evidence": "Paper Submission Deadline 30 October 2026",
+            "evidence": "Paper Submission Deadline 30 October 2026 (Firm Deadline)",
             "edition_evidence": "IEEE International Conference on Communications (ICC) 2027",
             "cycle_evidence": "",
             "cycle": "single",
@@ -576,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-23T14:13:49.982709+00:00",
+    "checked": "2026-12-24T14:14:49.477475+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -713,7 +713,7 @@
         }
       }
     },
-    "checked": "2026-12-23T14:13:50.748835+00:00",
+    "checked": "2026-12-24T14:14:53.589974+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1175,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-23T14:14:01.677923+00:00",
+    "checked": "2026-12-24T14:14:54.313290+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1338,7 +1338,7 @@
         }
       }
     },
-    "checked": "2026-12-23T14:14:02.472903+00:00",
+    "checked": "2026-12-24T14:14:56.848640+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
