@@ -2,9 +2,9 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-24T14:14:13.600124+00:00",
+    "checked": "2026-12-25T14:10:48.134400+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
   "mobicom-2027-main": {
     "deadlines": {
@@ -68,7 +68,7 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:20.281204+00:00",
+    "checked": "2026-12-25T14:11:58.263000+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -135,9 +135,9 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:20.665702+00:00",
+    "checked": "2026-12-25T14:11:58.716355+00:00",
     "status": "partial",
-    "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
+    "error": "https://infocom2027.ieee-infocom.org/call-papers: ServerError",
     "initialized": true
   },
   "conext-2027-main": {
@@ -202,7 +202,7 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:42.030531+00:00",
+    "checked": "2026-12-25T14:12:06.372218+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:42.317345+00:00",
+    "checked": "2026-12-25T14:12:06.678427+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -432,7 +432,7 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:48.684288+00:00",
+    "checked": "2026-12-25T14:12:08.179309+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -440,7 +440,7 @@
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-24T14:14:48.933443+00:00",
+    "checked": "2026-12-25T14:12:08.518366+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -532,7 +532,7 @@
         }
       },
       "https://icc2027.ieee-icc.org/authors": {
-        "hash": "49d2ae2ad0eda9b6bfdb888fa8df07045b4f2d399aea16cea1d68ba2892c0c33",
+        "hash": "21e31944b3a0f186fd06ed71d6d0d2f42e2218fa2f419272837ef36b4eaf4f42",
         "found": {
           "single|paper": {
             "date": "2026-10-30",
@@ -576,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:49.477475+00:00",
+    "checked": "2026-12-25T14:12:09.724078+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -713,7 +713,7 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:53.589974+00:00",
+    "checked": "2026-12-25T14:12:14.820392+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1175,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:54.313290+00:00",
+    "checked": "2026-12-25T14:12:15.930967+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1338,7 +1338,7 @@
         }
       }
     },
-    "checked": "2026-12-24T14:14:56.848640+00:00",
+    "checked": "2026-12-25T14:12:16.968676+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
