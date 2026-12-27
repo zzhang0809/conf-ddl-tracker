@@ -2,7 +2,7 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-26T13:36:28.728739+00:00",
+    "checked": "2026-12-27T13:49:24.735422+00:00",
     "status": "error",
     "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
@@ -68,9 +68,9 @@
         }
       }
     },
-    "checked": "2026-12-26T13:36:38.250872+00:00",
-    "status": "error",
-    "error": "https://www.sigmobile.org/mobicom/2027/cfp.html: ValueError",
+    "checked": "2026-12-27T13:54:49.855888+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "infocom-2027-main": {
@@ -135,7 +135,7 @@
         }
       }
     },
-    "checked": "2026-12-26T13:39:18.379551+00:00",
+    "checked": "2026-12-27T13:54:50.252488+00:00",
     "status": "partial",
     "error": "https://infocom2027.ieee-infocom.org/call-papers: ServerError",
     "initialized": true
@@ -202,9 +202,9 @@
         }
       }
     },
-    "checked": "2026-12-26T13:39:25.159379+00:00",
-    "status": "error",
-    "error": "https://conferences.sigcomm.org/co-next/2027/partials/cfp.html: ValueError",
+    "checked": "2026-12-27T13:54:58.949960+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "secon-2027-main": {
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-26T13:41:38.206437+00:00",
+    "checked": "2026-12-27T13:54:59.219478+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -432,15 +432,15 @@
         }
       }
     },
-    "checked": "2026-12-26T13:41:39.514363+00:00",
-    "status": "error",
-    "error": "https://www.ieeelcn.org/: ValueError",
+    "checked": "2026-12-27T13:55:00.897449+00:00",
+    "status": "ok",
+    "error": "",
     "initialized": true
   },
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-26T13:41:46.560512+00:00",
+    "checked": "2026-12-27T13:55:01.095965+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -576,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-26T13:41:47.113302+00:00",
+    "checked": "2026-12-27T13:55:01.811005+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -713,7 +713,7 @@
         }
       }
     },
-    "checked": "2026-12-26T13:41:47.930962+00:00",
+    "checked": "2026-12-27T13:55:03.182509+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1175,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-26T13:41:48.569893+00:00",
+    "checked": "2026-12-27T13:55:04.476927+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1338,7 +1338,7 @@
         }
       }
     },
-    "checked": "2026-12-26T13:41:49.217741+00:00",
+    "checked": "2026-12-27T13:55:05.932848+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
