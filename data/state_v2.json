@@ -2,7 +2,7 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-29T15:19:30.835108+00:00",
+    "checked": "2026-12-30T14:37:42.148968+00:00",
     "status": "error",
     "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
   },
@@ -68,7 +68,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:19:43.454887+00:00",
+    "checked": "2026-12-30T14:37:48.480443+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -135,7 +135,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:19:44.080693+00:00",
+    "checked": "2026-12-30T14:37:48.823785+00:00",
     "status": "partial",
     "error": "https://infocom2027.ieee-infocom.org/call-papers: ServerError",
     "initialized": true
@@ -202,7 +202,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:19:59.148583+00:00",
+    "checked": "2026-12-30T14:38:01.933725+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:19:59.452510+00:00",
+    "checked": "2026-12-30T14:38:02.325699+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -432,7 +432,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:20:02.339793+00:00",
+    "checked": "2026-12-30T14:38:03.896415+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -440,7 +440,7 @@
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-29T15:20:02.676088+00:00",
+    "checked": "2026-12-30T14:38:04.369435+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -576,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:20:03.456930+00:00",
+    "checked": "2026-12-30T14:38:04.913566+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -713,7 +713,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:20:05.126671+00:00",
+    "checked": "2026-12-30T14:38:06.663349+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1175,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:20:06.913773+00:00",
+    "checked": "2026-12-30T14:38:08.272352+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1338,7 +1338,7 @@
         }
       }
     },
-    "checked": "2026-12-29T15:20:08.036421+00:00",
+    "checked": "2026-12-30T14:38:09.588397+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
