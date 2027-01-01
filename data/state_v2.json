@@ -2,9 +2,9 @@
   "sigcomm-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-31T14:48:28.276706+00:00",
+    "checked": "2027-01-01T15:14:43.959524+00:00",
     "status": "error",
-    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ServerError"
+    "error": "https://conferences.sigcomm.org/sigcomm/2027/cfp/: ValueError"
   },
   "mobicom-2027-main": {
     "deadlines": {
@@ -68,7 +68,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:48:42.928163+00:00",
+    "checked": "2027-01-01T15:14:52.437250+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -135,7 +135,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:48:43.198259+00:00",
+    "checked": "2027-01-01T15:14:52.753326+00:00",
     "status": "partial",
     "error": "https://infocom2027.ieee-infocom.org/call-papers: ValueError",
     "initialized": true
@@ -202,7 +202,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:51:06.803159+00:00",
+    "checked": "2027-01-01T15:15:54.498288+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -339,7 +339,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:51:06.989797+00:00",
+    "checked": "2027-01-01T15:15:54.694559+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -432,7 +432,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:51:08.763508+00:00",
+    "checked": "2027-01-01T15:15:55.957287+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -440,7 +440,7 @@
   "globecom-2027-main": {
     "deadlines": {},
     "cache": {},
-    "checked": "2026-12-31T14:51:09.041253+00:00",
+    "checked": "2027-01-01T15:15:56.343143+00:00",
     "status": "error",
     "error": "401 Client Error: Unauthorized for url: https://globecom2027.ieee-globecom.org/"
   },
@@ -576,7 +576,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:51:09.450911+00:00",
+    "checked": "2027-01-01T15:15:56.843193+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -713,7 +713,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:51:10.412744+00:00",
+    "checked": "2027-01-01T15:15:57.890268+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1175,7 +1175,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:51:11.421204+00:00",
+    "checked": "2027-01-01T15:15:58.704387+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
@@ -1338,7 +1338,7 @@
         }
       }
     },
-    "checked": "2026-12-31T14:51:12.269684+00:00",
+    "checked": "2027-01-01T15:15:59.382300+00:00",
     "status": "ok",
     "error": "",
     "initialized": true
